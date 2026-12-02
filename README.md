@@ -1,3 +1,5 @@
+# NOTE:  THIS IS NOT A SUPPORTED FEATURE BY IBM.  IBM SUPPORT WILL NOT HELP YOU. 
+
 # ltpa-1.0
 
 A Liberty user feature with a Java API to create LTPA keys in memory.
